@@ -1,0 +1,4 @@
+2025-08-06 19:12:57.777 +02:00 [INF] === Deployer Application Started ===
+2025-08-06 19:12:57.929 +02:00 [INF] Version: 1.0.0.0, Timestamp: "2025-08-06T19:12:57.9046037+02:00"
+2025-08-06 19:12:57.949 +02:00 [ERR] Configuration validation failed:
+2025-08-06 19:12:57.952 +02:00 [ERR]   - Source directory not found: C:\Publish\Output

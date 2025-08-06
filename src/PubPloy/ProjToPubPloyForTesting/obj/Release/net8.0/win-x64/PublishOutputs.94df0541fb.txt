@@ -1,0 +1,17 @@
+C:\publish\ProjToPubPloyForTesting\output\ProjToPubPloyForTesting.exe
+C:\publish\ProjToPubPloyForTesting\output\appsettings.ACC.json
+C:\publish\ProjToPubPloyForTesting\output\appsettings.json
+C:\publish\ProjToPubPloyForTesting\output\appsettings.PRD.json
+C:\publish\ProjToPubPloyForTesting\output\appsettings.TST.json
+C:\publish\ProjToPubPloyForTesting\output\ProjToPubPloyForTesting.dll
+C:\publish\ProjToPubPloyForTesting\output\ProjToPubPloyForTesting.deps.json
+C:\publish\ProjToPubPloyForTesting\output\ProjToPubPloyForTesting.runtimeconfig.json
+C:\publish\ProjToPubPloyForTesting\output\ProjToPubPloyForTesting.pdb
+C:\publish\ProjToPubPloyForTesting\output\Microsoft.AspNetCore.Authentication.Negotiate.dll
+C:\publish\ProjToPubPloyForTesting\output\Microsoft.AspNetCore.Connections.Abstractions.dll
+C:\publish\ProjToPubPloyForTesting\output\Microsoft.Extensions.Caching.Memory.dll
+C:\publish\ProjToPubPloyForTesting\output\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\publish\ProjToPubPloyForTesting\output\Microsoft.Extensions.Features.dll
+C:\publish\ProjToPubPloyForTesting\output\Microsoft.Extensions.Logging.Abstractions.dll
+C:\publish\ProjToPubPloyForTesting\output\Microsoft.Extensions.Options.dll
+C:\publish\ProjToPubPloyForTesting\output\System.DirectoryServices.Protocols.dll

@@ -1,0 +1,22 @@
+2025-08-06 18:55:34.416 +02:00 [INF] === Publisher Application Started ===
+2025-08-06 18:55:34.527 +02:00 [INF] Version: 1.0.0.0, Environment: TST
+2025-08-06 18:55:34.534 +02:00 [ERR] Configuration validation failed:
+2025-08-06 18:55:34.537 +02:00 [ERR]   - Project file not found: C:\dev\MyGitHub\public\apps\pordio\src\PubPloy\ProjToPubPloyForTesting\ProjToPubPloyForTesting.csproj
+2025-08-06 18:56:30.508 +02:00 [INF] === Publisher Application Started ===
+2025-08-06 18:56:30.617 +02:00 [INF] Version: 1.0.0.0, Environment: TST
+2025-08-06 18:56:30.747 +02:00 [INF] Starting Environment Diagnostics
+2025-08-06 18:56:31.258 +02:00 [INF] Using .NET SDK version: 9.0.302
+2025-08-06 18:56:31.263 +02:00 [INF] Environment Diagnostics completed successfully
+2025-08-06 18:56:31.267 +02:00 [INF] Starting Clean Output
+2025-08-06 18:56:31.274 +02:00 [INF] Clean Output completed successfully
+2025-08-06 18:56:31.278 +02:00 [INF] Starting Publish Application
+2025-08-06 18:57:08.198 +02:00 [INF] Publish Application completed successfully
+2025-08-06 18:57:08.222 +02:00 [INF] Starting Configuration Swap
+2025-08-06 18:57:08.303 +02:00 [WRN] Environment configuration file C:\publish\ProjToPubPloyForTesting\output\appsettings.TST.json not found
+2025-08-06 18:57:08.308 +02:00 [INF] Configuration Swap completed successfully
+2025-08-06 18:57:08.316 +02:00 [INF] Starting Selective Cleanup
+2025-08-06 18:57:08.417 +02:00 [WRN] Cleanup item not found: C:\publish\ProjToPubPloyForTesting\output\logs
+2025-08-06 18:57:08.423 +02:00 [WRN] Cleanup item not found: C:\publish\ProjToPubPloyForTesting\output\wwwroot\media
+2025-08-06 18:57:08.426 +02:00 [WRN] Cleanup item not found: C:\publish\ProjToPubPloyForTesting\output\logs
+2025-08-06 18:57:08.428 +02:00 [INF] Selective Cleanup completed successfully
+2025-08-06 18:57:08.431 +02:00 [INF] === Publisher Application Completed Successfully ===

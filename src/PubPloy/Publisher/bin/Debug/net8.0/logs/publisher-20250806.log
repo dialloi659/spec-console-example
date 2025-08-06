@@ -1,0 +1,45 @@
+2025-08-06 07:36:12.362 +02:00 [FTL] Application terminated unexpectedly
+Microsoft.Extensions.Options.OptionsValidationException: DataAnnotation validation failed for 'PublisherSettings' members: 'Environment' with the error: 'Environment is required'.; DataAnnotation validation failed for 'PublisherSettings' members: 'Platform' with the error: 'Platform is required'.; DataAnnotation validation failed for 'PublisherSettings' members: 'OutputPath' with the error: 'OutputPath is required'.; DataAnnotation validation failed for 'PublisherSettings' members: 'ProjectPath' with the error: 'ProjectPath is required'.
+   at Microsoft.Extensions.Options.OptionsFactory`1.Create(String name)
+   at Microsoft.Extensions.Options.UnnamedOptionsManager`1.get_Value()
+   at Program.<Main>$(String[] args) in C:\dev\MyGitHub\public\apps\pordio\src\PubPloy\Publisher\Program.cs:line 26
+2025-08-06 07:58:24.221 +02:00 [FTL] Application terminated unexpectedly
+Microsoft.Extensions.Options.OptionsValidationException: DataAnnotation validation failed for 'PublisherSettings' members: 'Environment' with the error: 'Environment is required'.; DataAnnotation validation failed for 'PublisherSettings' members: 'Platform' with the error: 'Platform is required'.; DataAnnotation validation failed for 'PublisherSettings' members: 'OutputPath' with the error: 'OutputPath is required'.; DataAnnotation validation failed for 'PublisherSettings' members: 'ProjectPath' with the error: 'ProjectPath is required'.
+   at Microsoft.Extensions.Options.OptionsFactory`1.Create(String name)
+   at Microsoft.Extensions.Options.UnnamedOptionsManager`1.get_Value()
+   at Program.<Main>$(String[] args) in C:\dev\MyGitHub\public\apps\pordio\src\PubPloy\Publisher\Program.cs:line 26
+2025-08-06 08:24:51.359 +02:00 [INF] === Publisher Application Started ===
+2025-08-06 08:24:51.465 +02:00 [INF] Version: 1.0.0.0, Environment: TST
+2025-08-06 08:24:51.529 +02:00 [INF] Starting Clean Output
+2025-08-06 08:24:51.535 +02:00 [INF] Clean Output completed successfully
+2025-08-06 08:24:51.538 +02:00 [INF] Starting Publish Application
+2025-08-06 08:24:53.141 +02:00 [ERR] dotnet publish failed with exit code 1. Error: 
+2025-08-06 08:24:53.190 +02:00 [WRN] Attempt 1 of dotnet publish failed
+System.InvalidOperationException: dotnet publish failed with exit code 1
+   at Publisher.Services.Steps.PublishStep.<>c__DisplayClass7_0.<<ExecuteAsync>b__0>d.MoveNext() in C:\dev\MyGitHub\public\apps\pordio\src\PubPloy\Publisher\Services\Steps\PublishStep.cs:line 62
+--- End of stack trace from previous location ---
+   at Publisher.Services.RetryService.ExecuteWithRetryAsync[T](Func`1 operation, Int32 maxRetries, String operationName, CancellationToken cancellationToken) in C:\dev\MyGitHub\public\apps\pordio\src\PubPloy\Publisher\Services\RetryService.cs:line 30
+2025-08-06 08:24:53.227 +02:00 [INF] Retrying dotnet publish (attempt 1/2)
+2025-08-06 08:24:56.094 +02:00 [ERR] dotnet publish failed with exit code 1. Error: 
+2025-08-06 08:24:56.137 +02:00 [WRN] Attempt 2 of dotnet publish failed
+System.InvalidOperationException: dotnet publish failed with exit code 1
+   at Publisher.Services.Steps.PublishStep.<>c__DisplayClass7_0.<<ExecuteAsync>b__0>d.MoveNext() in C:\dev\MyGitHub\public\apps\pordio\src\PubPloy\Publisher\Services\Steps\PublishStep.cs:line 62
+--- End of stack trace from previous location ---
+   at Publisher.Services.RetryService.ExecuteWithRetryAsync[T](Func`1 operation, Int32 maxRetries, String operationName, CancellationToken cancellationToken) in C:\dev\MyGitHub\public\apps\pordio\src\PubPloy\Publisher\Services\RetryService.cs:line 30
+2025-08-06 08:24:56.141 +02:00 [INF] Retrying dotnet publish (attempt 2/2)
+2025-08-06 08:25:00.987 +02:00 [ERR] dotnet publish failed with exit code 1. Error: 
+2025-08-06 08:25:01.019 +02:00 [WRN] Attempt 3 of dotnet publish failed
+System.InvalidOperationException: dotnet publish failed with exit code 1
+   at Publisher.Services.Steps.PublishStep.<>c__DisplayClass7_0.<<ExecuteAsync>b__0>d.MoveNext() in C:\dev\MyGitHub\public\apps\pordio\src\PubPloy\Publisher\Services\Steps\PublishStep.cs:line 62
+--- End of stack trace from previous location ---
+   at Publisher.Services.RetryService.ExecuteWithRetryAsync[T](Func`1 operation, Int32 maxRetries, String operationName, CancellationToken cancellationToken) in C:\dev\MyGitHub\public\apps\pordio\src\PubPloy\Publisher\Services\RetryService.cs:line 30
+2025-08-06 08:25:01.023 +02:00 [ERR] dotnet publish failed after 2 retries
+System.InvalidOperationException: dotnet publish failed with exit code 1
+   at Publisher.Services.Steps.PublishStep.<>c__DisplayClass7_0.<<ExecuteAsync>b__0>d.MoveNext() in C:\dev\MyGitHub\public\apps\pordio\src\PubPloy\Publisher\Services\Steps\PublishStep.cs:line 62
+--- End of stack trace from previous location ---
+   at Publisher.Services.RetryService.ExecuteWithRetryAsync[T](Func`1 operation, Int32 maxRetries, String operationName, CancellationToken cancellationToken) in C:\dev\MyGitHub\public\apps\pordio\src\PubPloy\Publisher\Services\RetryService.cs:line 30
+2025-08-06 08:25:01.059 +02:00 [ERR] Publish Application failed
+System.InvalidOperationException: dotnet publish failed with exit code 1
+   at Publisher.Services.RetryService.ExecuteWithRetryAsync[T](Func`1 operation, Int32 maxRetries, String operationName, CancellationToken cancellationToken) in C:\dev\MyGitHub\public\apps\pordio\src\PubPloy\Publisher\Services\RetryService.cs:line 41
+   at Publisher.Services.Steps.PublishStep.ExecuteAsync(PublisherSettings settings, CancellationToken cancellationToken) in C:\dev\MyGitHub\public\apps\pordio\src\PubPloy\Publisher\Services\Steps\PublishStep.cs:line 33
+2025-08-06 08:25:01.063 +02:00 [ERR] Step Publish Application failed, aborting execution

@@ -1,0 +1,10 @@
+2025-08-06 19:13:51.442 +02:00 [INF] === Deployer Application Started ===
+2025-08-06 19:13:51.501 +02:00 [INF] Version: 1.0.0.0, Timestamp: "2025-08-06T19:13:51.4922661+02:00"
+2025-08-06 19:13:51.571 +02:00 [INF] Starting Create Backup
+2025-08-06 19:13:51.582 +02:00 [INF] Creating backup: backup_20250806_191351
+2025-08-06 19:13:51.604 +02:00 [INF] Backup created successfully: backup_20250806_191351 (0.61 MB)
+2025-08-06 19:13:51.609 +02:00 [INF] Backup created successfully: backup_20250806_191351 (0.61 MB)
+2025-08-06 19:13:51.612 +02:00 [INF] Create Backup completed successfully
+2025-08-06 19:13:51.616 +02:00 [INF] Starting Deploy Application
+2025-08-06 19:13:51.750 +02:00 [INF] Deploy Application completed successfully
+2025-08-06 19:13:51.755 +02:00 [INF] === Deployer Application Completed Successfully ===
