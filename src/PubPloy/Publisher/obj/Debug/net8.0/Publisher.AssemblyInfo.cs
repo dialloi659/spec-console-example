@@ -15,7 +15,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCopyrightAttribute("© 2025")]
 [assembly: System.Reflection.AssemblyDescriptionAttribute("Publisher with configuration management")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e491de7062151af5f256eb6eab13f495905c2718")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0ebfef1cbabac5d0f22a16c06ff6d57212cc8a0d")]
 [assembly: System.Reflection.AssemblyProductAttribute("Publisher Tool")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Publisher")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
